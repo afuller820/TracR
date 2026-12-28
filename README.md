@@ -19,7 +19,7 @@ For authentication, I am using **email and password** and **Sign in with Google*
 **I may add cloud storage but may be later.**
 
 ## Current Task
-Create the landing page. This will be the initial page when users see when they type the domain name.
+Create the landing page. This will be the initial page users see when they type the domain name.
 
 ## Task(s) Completed
 1. Setup Springboot and PostgreSQL database
