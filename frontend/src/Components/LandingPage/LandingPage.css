@@ -1,0 +1,38 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    background: linear-gradient(to bottom,rgba(0, 0, 0, 1) 0%, rgba(155, 42, 42, 1) 100%);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #fff;
+}
+
+p {
+    color: #fff;
+}
+
+.landing-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.hero {
+    text-align: center;
+}
+
+.hero .hero-title {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero .hero-subtitle {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
