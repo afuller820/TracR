@@ -8,7 +8,7 @@ This app is an ongoing project that I am working on to enhance my backend skills
 I am currently using Java as my backend along with PostgreSQL, and ReactJS as my frontend. I may add cloud storage but may be later.
 
 ## Current Task
-Creating th
+Creating the signup page using Firebase UI
 
 ## Task(s) Completed
 1. Setup Springboot and PostgreSQL database
